@@ -1,0 +1,18 @@
+# Pesos de los modelos (pesan mucho y se pueden regenerar)
+*.pth
+*.pt
+
+# Predicciones guardadas de los experimentos (se regeneran al entrenar)
+resultados/preds/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
